@@ -1,14 +1,11 @@
 import fs from 'node:fs'
-import sharp from 'sharp'
 import subset from 'subset-font'
 import * as icons from 'simple-icons'
 import {createHash} from 'node:crypto'
 const read=p=>JSON.parse(fs.readFileSync(p)), c=read('profile/config.json'), path='profile/data/github.json',sample=!fs.existsSync(path)
 const d=sample?{stats:[130,20,10,4,12],langs:{JavaScript:47,Python:31,TypeScript:18,CSS:4},days:Array.from({length:365},(_,i)=>[new Date(Date.UTC(2025,0,i+1)).toISOString().slice(0,10),i%13<5?i%5+1:0])}:read(path)
 const font=fs.readFileSync('node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2')
-const mask=Buffer.from('<svg width="146" height="146"><path fill="white" d="M38 146L45 112 50 99 53 88Q25 40 49 25Q88 -1 100 36L105 52 111 64 108 68 109 78Q109 89 99 89L93 103 111 125 115 146Z"/></svg>')
-const face=await sharp('profile/avatar.jpg').extract({left:53,top:132,width:146,height:146}).composite([{input:mask,blend:'dest-in'}]).png().toBuffer()
-const px=await sharp(face).resize(40,40).ensureAlpha().raw().toBuffer()
+const pixels=read('profile/portrait.json').join('')
 const glyph={M:[17,27,21,21,17,17,17],I:[31,4,4,4,4,4,31],N:[17,25,25,21,19,19,17],H:[17,17,17,31,17,17,17],E:[31,16,16,30,16,16,31],U:[17,17,17,17,17,17,14]}
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const rect=(x,y,w,h,b,r=3)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${b}"/>`
@@ -43,11 +40,10 @@ for(const mode of themes){
  if(dark)cards.push({id,alt,url,size})
  }
  let s=''
- const tones=(dark?'3c1014 681217 991116 c52328 e44449 ff7773 ffb1a0':'62080d 940b11 bb171a e33536 f56560 fa938b f8bfb3').split(' ')
+ const tones=(dark?'350c10 76101a ba2830 ef5050 ff8072 ffa493 ffd1bb':'62080d 940b11 bb171a e33536 f56560 fa938b f8bfb3').split(' ')
  for(let i=0;i<1600;i++){
- const x=i%40,y=Math.floor(i/40),v=px[i*4]*.3+px[i*4+1]*.6+px[i*4+2]*.1
- const level=Math.max(0,Math.min(6,Math.floor((v-8)/30)))
- s+=anim(rect(32+x*9,31+y*9,8,8,px[i*4+3]>125?'#'+tones[dark?6-level:level]:q[0],1.7),(x+y)*.016)
+ const x=i%40,y=Math.floor(i/40)
+ s+=anim(rect(32+x*9,31+y*9,8,8,pixels[i]!=='.'?'#'+tones[pixels[i]]:q[0],1.7),(x+y)*.016)
  }
  s+=txt(455,83,'@'+c.user,26,red)
  let col=0
