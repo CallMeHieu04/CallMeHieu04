@@ -1,0 +1,11 @@
+{
+ "user":"CallMeHieu04","name":"MINH HIEU","full":"Phan Minh Hiếu","role":"Web applications & APIs","location":"",
+ "about":[["2026-12-27","Build listening and reading tests for MiHi TOEIC"],["2026-11-05","Start TaskHub with role-based workspaces"],["2026-08-27","Fit up to nine PDF pages on one A4 sheet"],["2023-11-19","Join GitHub as @CallMeHieu04"]],
+ "stack":["Python","FastAPI","SQLAlchemy","PostgreSQL","Redis","Docker","Git","GitHub","JavaScript","TypeScript","Node.js","Express","HTML5","CSS","Tailwind CSS","Vite"],
+ "projects":[
+ ["mihi-toeic","Practice TOEIC listening and reading with full or timed mini tests.","JavaScript","Node.js","Express"],
+ ["fastapi-task-management","Organize tasks across workspaces with role-based access.","Python","FastAPI","Redis"],
+ ["pdf-grid-imposition","Arrange multiple PDF pages on A4 and preview margins before printing.","CSS","PDF.js","pdf-lib"],
+ ["my-portfolio","Explore my web projects and the tools I use to build them.","TypeScript","Vite","Portfolio"]],
+ "links":[["GitHub","https://github.com/CallMeHieu04","github"],["Portfolio","https://my-portfolio-mi-hi04.vercel.app","vercel"],["Projects","https://github.com/CallMeHieu04?tab=repositories","git"],["PDF tool","https://pdf-grid-imposition.vercel.app","files"]]
+}
