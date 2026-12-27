@@ -1,22 +1,19 @@
-<img src="./hieu.svg" width="100%" alt="Phan Minh Hiếu — Web applications &amp; APIs" />
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg"><img width="100%" alt="Phan Minh Hiếu | Web applications &amp; APIs" src="./profile/cards/header-light.svg"></picture></p>
 
-Mình là **Hiếu**. Mình viết ứng dụng web để luyện thi TOEIC, chuẩn bị tài liệu in và quản lý công việc nhóm.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img width="100%" alt="Build listening and reading tests for MiHi TOEIC / Start TaskHub with role-based workspaces / Fit up to nine PDF pages on one A4 sheet / Join GitHub as @CallMeHieu04" src="./profile/cards/about-light.svg"></picture></p>
 
-[**Portfolio ↗**](https://my-portfolio-mi-hi04.vercel.app)　·　[Tất cả dự án](https://github.com/CallMeHieu04?tab=repositories)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img width="100%" alt="Python, FastAPI, SQLAlchemy, PostgreSQL, Redis, Docker, Git, GitHub, JavaScript, TypeScript, Node.js, Express, HTML5, CSS, Tailwind CSS, Vite" src="./profile/cards/stack-light.svg"></picture></p>
 
-## Dự án nổi bật
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img width="49%" alt="Commits 120, PRs 8, Issues 0, Stars 0, Repos 12" src="./profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img width="49%" alt="Code by language: JavaScript, TypeScript, Python, CSS, Other" src="./profile/cards/languages-light.svg"></picture></p>
 
-### [MiHi TOEIC](https://github.com/CallMeHieu04/mihi-toeic)
-Luyện nghe và đọc với 21 đề đầy đủ và 20 đề rút gọn. Sau mỗi bài, bạn có thể xem tỷ lệ trả lời đúng của từng kỹ năng.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img width="100%" alt="138 contributions / 1 current / 6 longest" src="./profile/cards/streak-light.svg"></picture></p>
 
-`JavaScript` `Node.js` `Express` `Tailwind CSS`
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"><img width="100%" alt="Selected projects" src="./profile/cards/projects-light.svg"></picture></p>
 
-### [Gom trang PDF](https://github.com/CallMeHieu04/pdf-grid-imposition)　·　[Thử ngay ↗](https://pdf-grid-imposition.vercel.app)
-Xếp 2, 4, 6 hoặc 9 trang PDF lên một tờ A4. Bạn có thể chỉnh lề, khoảng cách và xem trước bố cục trước khi in.
+<p align="center"><a href="https://github.com/CallMeHieu04/mihi-toeic"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project0-dark.svg"><img width="49%" alt="mihi-toeic | Practice TOEIC listening and reading with full or timed mini tests." src="./profile/cards/project0-light.svg"></picture></a> <a href="https://github.com/CallMeHieu04/fastapi-task-management"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project1-dark.svg"><img width="49%" alt="fastapi-task-management | Organize tasks across workspaces with role-based access." src="./profile/cards/project1-light.svg"></picture></a></p>
 
-`JavaScript` `PDF.js` `pdf-lib`
+<p align="center"><a href="https://github.com/CallMeHieu04/pdf-grid-imposition"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project2-dark.svg"><img width="49%" alt="pdf-grid-imposition | Arrange multiple PDF pages on A4 and preview margins before printing." src="./profile/cards/project2-light.svg"></picture></a> <a href="https://github.com/CallMeHieu04/my-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project3-dark.svg"><img width="49%" alt="my-portfolio | Explore my web projects and the tools I use to build them." src="./profile/cards/project3-light.svg"></picture></a></p>
 
-### [TaskHub](https://github.com/CallMeHieu04/fastapi-task-management)
-API quản lý dự án và công việc nhóm. Mỗi nhóm có không gian làm việc riêng và có thể phân quyền cho thành viên theo vai trò.
+<p align="center"><a href="https://github.com/CallMeHieu04"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link0-dark.svg"><img width="23%" alt="GitHub" src="./profile/cards/link0-light.svg"></picture></a> <a href="https://my-portfolio-mi-hi04.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link1-dark.svg"><img width="23%" alt="Portfolio" src="./profile/cards/link1-light.svg"></picture></a> <a href="https://github.com/CallMeHieu04?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link2-dark.svg"><img width="23%" alt="Projects" src="./profile/cards/link2-light.svg"></picture></a> <a href="https://pdf-grid-imposition.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link3-dark.svg"><img width="23%" alt="PDF tool" src="./profile/cards/link3-light.svg"></picture></a></p>
 
-`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Redis`
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><img width="100%" alt="git push origin main / Everything up-to-date" src="./profile/cards/footer-light.svg"></picture></p>
