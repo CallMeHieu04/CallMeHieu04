@@ -18,7 +18,7 @@ const cards=[],themes=['dark','light']
 fs.mkdirSync('profile/cards',{recursive:true})
 for(const mode of themes){
  const dark=mode==='dark'
- const [bg,edge,fg,muted,...q]=(dark?'07150F 1B392A EAFBF0 A1BFAF 10271C 155634 18844A 2BBC66 63EB92':'F4FBF5 CDE6D4 0C2719 486653 E1F1E5 A6E6B7 59CC80 16994C 086533').split(' ').map(v=>'#'+v)
+ const [bg,edge,fg,muted,...q]=(dark?'18131C 3C2E40 FFF5EF CAB3BD 291F2D 674252 A8676A E6907A FFC39E':'FFF8F3 EFD8CC 33202A 76565A F9EAE1 FFD2B6 F7A579 D56B45 994425').split(' ').map(v=>'#'+v)
  const accent=q[4],txt=(x,y,v,z=24,color=fg,a='start')=>`<text x="${x}" y="${y}" text-anchor="${a}" font-size="${z}" fill="${color}">${esc(v)}</text>`
  const title=(n,t)=>txt(36,53,n,23,accent)+txt(91,53,t,26)
  async function save(id,w,h,s,alt,url='',size=100){
@@ -40,7 +40,7 @@ for(const mode of themes){
  if(dark)cards.push({id,alt,url,size})
  }
  let s=''
- const tones=(dark?'0b301d 0e5530 128343 25b95c 59de85 94f2ac d2ffda':'05371c 095c2e 0e833f 1ba953 47cd72 80e69c bcf6c9').split(' ')
+ const tones=(dark?'442C40 754454 A46467 DC8576 F6A282 FFCAAA FFEADC':'412437 703D47 9B5050 CB7058 EF926A FFB88E FFDDC2').split(' ')
  for(let i=0;i<1600;i++){
  const x=i%40,y=Math.floor(i/40)
  s+=anim(rect(32+x*9,31+y*9,8,8,pixels[i]!=='.'?'#'+tones[pixels[i]]:q[0],1.7),(x+y)*.016)

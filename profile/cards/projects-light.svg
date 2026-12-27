@@ -9,4 +9,4 @@
  @keyframes flip{0%,100%{opacity:0;transform:scaleX(0)}5%,95%{opacity:1;transform:scaleX(1)}}
  @keyframes fall{0%,100%{opacity:0;transform:translateY(-42px)}4%,96%{opacity:1;transform:translateY(0)}}
  @keyframes shine{0%,100%{opacity:0}4%,18%,96%{opacity:1}12%{opacity:1;filter:brightness(1.7)}}}
- </style><rect x="1" y="1" width="1278" height="82" rx="26" fill="#F4FBF5" stroke="#CDE6D4" stroke-width="2"/><text x="36" y="53" text-anchor="start" font-size="23" fill="#086533">06</text><text x="91" y="53" text-anchor="start" font-size="26" fill="#0C2719">Selected projects</text><g class="pop" style="animation-delay:0.00s"><text x="1240" y="53" text-anchor="end" font-size="20" fill="#486653">04 REPOS</text></g></svg>
+ </style><rect x="1" y="1" width="1278" height="82" rx="26" fill="#FFF8F3" stroke="#EFD8CC" stroke-width="2"/><text x="36" y="53" text-anchor="start" font-size="23" fill="#994425">06</text><text x="91" y="53" text-anchor="start" font-size="26" fill="#33202A">Selected projects</text><g class="pop" style="animation-delay:0.00s"><text x="1240" y="53" text-anchor="end" font-size="20" fill="#76565A">04 REPOS</text></g></svg>
