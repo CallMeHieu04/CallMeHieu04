@@ -6,7 +6,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img width="49%" alt="Commits 141, PRs 8, Issues 0, Stars 0, Repos 12" src="./profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img width="49%" alt="Code by language: JavaScript, TypeScript, Python, CSS, Other" src="./profile/cards/languages-light.svg"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img width="100%" alt="159 contributions / 1 current / 6 longest" src="./profile/cards/streak-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img width="100%" alt="159 contributions / 0 current / 6 longest" src="./profile/cards/streak-light.svg"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-dark.svg"><img width="100%" alt="Selected projects" src="./profile/cards/projects-light.svg"></picture></p>
 
